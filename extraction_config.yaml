@@ -1,0 +1,30 @@
+# ============================================================
+#  NL-18 Extraction Pipeline Configuration
+#  Edit this file before running: python3 pipeline.py
+#                              or: python3 nl18_extractor.py run
+# ============================================================
+
+# Full path to the folder containing FY* subfolders
+base_path: "C:\\Users\\ayush\\Downloads\\All_NLs_Database\\ALL_NLs"
+
+# Fiscal years to process — list one or more
+fiscal_years:
+  # - FY2025
+  - FY_26_(2025-2026)
+
+quarters:
+  - Q1
+  - Q2
+  - Q3
+
+# Full path to the master Excel output file
+master_sheet_path: "C:\\Users\\ayush\\Downloads\\All_NLs_Database\\ALL_NLs\\NL18_Master.xlsx"
+
+# Full path to the processed log file (.json)
+# Do NOT delete this file between runs — it enables incremental extraction.
+processed_log_path: "C:\\Users\\ayush\\Downloads\\All_NLs_Database\\ALL_NLs\\.nl18_processed_log.json"
+
+# How to handle consolidated PDFs
+# 'dynamic' = scan pages using keyword detection to find the NL-18 section
+# 'skip'    = ignore all consolidated PDFs entirely
+consolidated_mode: skip
